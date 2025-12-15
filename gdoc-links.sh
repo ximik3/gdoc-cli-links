@@ -12,10 +12,10 @@ usage() {
   echo "Fetches and displays links from a Google Docs document."
   echo ""
   echo "Options:"
-  echo "  -r, --refresh   Force refresh the links file from Google Docs API."
-  echo "  -d, --doc-id    Specify the Google Doc ID. (Required)"
+  echo "  -r, --refresh      Force refresh the links file from Google Docs API."
+  echo "  -d, --doc-id       Specify the Google Doc ID. (Required)"
   echo "  -p, --project-id   Specify the Google Cloud Project ID. (Required)"
-  echo "  -h, --help      Display this help message and exit."
+  echo "  -h, --help         Display this help message and exit."
   exit 0
 }
 
