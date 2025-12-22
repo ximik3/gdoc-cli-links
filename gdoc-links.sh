@@ -21,7 +21,7 @@ usage() {
 
 force_refresh=false
 
-while getopts "r:d:p:h-:" opt; do
+while getopts "rd:p:h-:" opt; do
   case "$opt" in
     r)
       force_refresh=true
@@ -164,8 +164,8 @@ BEGIN {
     url = $3;
     if (type == "HEADING_1") {
         h1_text = text;
-        h3_text = " ";
-        url = "<>";
+        h3_text = "*";
+        url = "";
     } else if (type == "HEADING_3") {
         h3_text = text;
         url = "";
